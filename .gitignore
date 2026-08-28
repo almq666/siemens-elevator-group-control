@@ -1,0 +1,12 @@
+# TIA Portal local/extracted caches
+IM/
+Logs/
+System/
+XRef/
+Vci/
+*.rslt
+
+# Local and OS files
+Thumbs.db
+Desktop.ini
+*.lnk
